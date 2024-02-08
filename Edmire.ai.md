@@ -12,5 +12,5 @@ Edmire.ai: Elevating Education Management with ERPNext Excellence
 3. After installing the frappe and ERPNext then install the Education app
 4. Once the Frappe bench, ERPNext and Education is installed, install the Edmire.ai App by using  
            ``` $ bench get-app edmire.ai ```
-5. After that you can install the Edmire.ai app on the required site by running
+5. After that you can install the Edmire.ai app on the required site by running``
            ``` $ bench –site sitename install-app edmire.ai ```
